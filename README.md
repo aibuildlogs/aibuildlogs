@@ -33,8 +33,21 @@ I build and ship AI products in public. Backend engineer for 12 years, mostly di
 
 ### 🛠️ Tech stack
 
+**Backend and cloud**
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi,django,java,spring,js,nextjs,aws,dynamodb,vercel" alt="Python, FastAPI, Django, Java, Spring, JavaScript, Next.js, AWS, DynamoDB, Vercel" />
+</p>
+
+**AI tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/MCP-121316?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/AI_agents-7C3AED?style=for-the-badge" alt="AI agents" />
+  <img src="https://img.shields.io/badge/RAG-2F6FED?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/On--device_LLMs-121316?style=for-the-badge&logo=apple&logoColor=white" alt="On-device LLMs" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 </p>
 
 ### 📊 GitHub stats
