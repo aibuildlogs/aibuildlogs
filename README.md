@@ -3,8 +3,9 @@
 <a href="https://sumitpathak.me"><img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=32&duration=2800&pause=900&color=F0489B&center=true&vCenter=true&width=760&height=70&lines=Hey%2C+I%27m+Sumit+Pathak;I+build+and+ship+AI+products+in+public;Backend+engineer+for+12+years;Distributed+systems+on+AWS" alt="Hey, I'm Sumit Pathak. I build and ship AI products in public." /></a>
 
 <a href="https://sumitpathak.me"><img src="https://img.shields.io/badge/sumitpathak.me-121316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://www.linkedin.com/in/sumitpathak92/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/aibuildlogs/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://x.com/aibuildlogs"><img src="https://img.shields.io/badge/@aibuildlogs-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/aibuildlogs/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://traqdeals.com"><img src="https://img.shields.io/badge/Traqdeals-2F6FED?style=for-the-badge" alt="Traqdeals" /></a>
 
 </div>
@@ -44,6 +45,6 @@ I build and ship AI products in public. Backend engineer for 12 years, mostly di
 
 <div align="center">
 
-📩 Want something built? [Message me on LinkedIn](https://www.linkedin.com/in/sumitpathak92/).
+📩 Want something built? [Message me on LinkedIn](https://www.linkedin.com/in/aibuildlogs/).
 
 </div>
